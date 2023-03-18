@@ -29,7 +29,7 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 
 | Endpoint                                  | Resultado                                                               | Método   |
 |------------------------------------------ |-------------------------------------------------------------------------|:--------:|
-|`/trabajador`                              | Muestra todos los trabajadores                                          | GET      |
+|`/trabajadores`                              | Muestra todos los trabajadores                                          | GET      |
 |`/trabajador/{id}`                         | Muestra un trabajador concreto                                          | GET      |
 |`/trabajador/{id}`                         | Añade un nuevo trabajador                                               | POST     |
 |`/trabajador/{id}`                         | Actualiza los datos de un usuario(p.e. las mejoras adquiridas)          | PUT      |
