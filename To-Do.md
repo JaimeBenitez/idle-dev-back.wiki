@@ -12,19 +12,6 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 
 **CÓDIGO**
 
-- [ ] EndPoint en lenguaje que permita sacar a los trabajadores de cada lenguaje, algo así:
-
-| Endpoint                                  | Resultado                                                               | Método   |
-|------------------------------------------ |-------------------------------------------------------------------------|:--------:|
-|`/lenguaje/{id}/trabajadores`              | Muestra todos los trabajadores de un lenguaje concreto                  | GET      |
-
-- [ ] EndPoint en lenguaje que permita sacar a los trabajadores de cada lenguaje, algo así:
-
-| Endpoint                                  | Resultado                                                               | Método   |
-|------------------------------------------ |-------------------------------------------------------------------------|:--------:|
-|`/trabajador/{id}/mejoras`                 | Muestra todas las mejoras de un trabajador concreto                     | GET      |
- 
-
 - [x] Crud de Trabajador, estos son los que podrán conseguir las mejoras para los diversos lenguajes
 
 | Endpoint                                  | Resultado                                                               | Método   |
@@ -54,14 +41,16 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 |`/partida/empresa/{id}`                  | Actualiza la información de una empresa en una partida (Guardar partida)  | PUT      |
 
 
-- [ ] Crud Trabajador_Lenguaje, aquí se guardan los datos sobre los trabajadores que afectan a cada lenguaje
+- [x] Crud Trabajador_Lenguaje, aquí se guardan los datos sobre las relaciones entre trabajador y lenguaje
 
 | Endpoint                                  | Resultado                                                                | Método   |
 |------------------------------------------ |--------------------------------------------------------------------------|:--------:|
+|`/lenguaje/{id}/trabajadores`              | Muestra todos los trabajadores de un lenguaje concreto                   | GET      |
+|`/trabajador/{id}/mejoras`                 | Muestra todas las mejoras de un trabajador concreto                      | GET      |
 |`/lenguaje/trabajador/{id}`                | Crea un nuevo registro de trabajador en un lenguaje                      | POST     |
 |`/lenguaje/trabajador/{id}`                | Actualiza la información de un trabajador en un lenguaje(Guardar partida)| PUT      |
 
-**Al igual que en los 2 casos anteriores, no son necesarios GETs aquí ya que esta info se recuperará mediante DTO en la tabla de Lenguaje**
+**Aqui se recogen los dtos que engloban a las 2 tablas**
 
 - [ ] Crud Trabajador_Mejora, aquí se guardan los datos sobre los trabajadores que tienen cada mejora
 
