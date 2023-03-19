@@ -30,7 +30,7 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 |`/partida/lenguaje/{id}`                 | Crea un nuevo registro de lenguaje en una partida                       | POST     |
 |`/partida/lenguaje/{id}`                 | Actualiza la información de un lenguaje en una partida (Guardar Partida)| PUT      |
 
-**En principio ninguna de las tablas intermedias tendrá gets, ya que esa información se sacará directamente desde Partida mediante el uso de DTOs**
+**Los gets de las tablas intermedias consistirán en los datos de las 2 tablas que relacionan
 
 
 - [ ] Crud Empresa_Partida, aquí se guardan los datos sobre las empresas que posee el jugador en su partida
