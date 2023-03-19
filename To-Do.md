@@ -21,7 +21,7 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 |`/trabajador/{id}`                         | Añade un nuevo trabajador                                               | POST     |
 |`/trabajador/{id}`                         | Actualiza los datos de un usuario(p.e. las mejoras adquiridas)          | PUT      |
 
-**NOTA: Las propiedades de los trabajadores serán generadas aleatoriamente al comprar uno**
+- [ ] **NOTA: Las propiedades de los trabajadores serán generadas aleatoriamente al comprar uno**
 
 - [ ] Crud Lenguaje_Partida, aquí se guardan los datos sobre los lenguajes que posee el jugador en su partida
 
