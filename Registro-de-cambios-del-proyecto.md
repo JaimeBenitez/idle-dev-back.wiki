@@ -1,4 +1,4 @@
-# Registro de cambios del proyecto
+
 
 Aquí detallaremos los cambios y el trabajo realizado en cada día de desarrollo
 
