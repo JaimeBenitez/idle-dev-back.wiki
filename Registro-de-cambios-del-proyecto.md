@@ -2,7 +2,7 @@
 
 Aquí detallaremos los cambios y el trabajo realizado en cada día de desarrollo
 
-## 15/03/15
+## 15/03
 
 ### Base de datos
 
@@ -14,3 +14,15 @@ Aquí detallaremos los cambios y el trabajo realizado en cada día de desarrollo
 * Creado el modelo Trabajador_mejora
 * Creado el repositorio Trabajador_mejora
 * Modificados los modelos de Trabajador y mejora para que acepten ahora la relación M:N
+
+## 18/03
+
+### Base de datos
+
+* Añadidos nuevos datos
+
+### Código
+
+* Crud de trabajador completo
+* Dtos de trabajador, crear trabajador y modificar trabajador
+* Error 404 de trabajador
