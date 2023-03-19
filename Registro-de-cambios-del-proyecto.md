@@ -38,3 +38,6 @@ Aquí detallaremos los cambios y el trabajo realizado en cada día de desarrollo
 * Crud completo de trabajador_lenguaje
 * Dtos que combinan los datos de trabajador y lenguaje
 * Errores 404 necesarios para el crud de trabajador_lenguaje
+
+### Problemas
+* Al intentar sacar los datos del lenguaje asociado a un trabajador desde el crud de trabajadores me encontraba el problema de que todos los valores de la tabla intermedia y de la tabla lenguajes me aparecían como nulos. La manera de solucionarlo ha sido sacar esos datos mediante DTOs pero en el CRUD de la tabla intermedia, que es la que poseía los datos de ambas tablas. Esto se hará de la misma manera en el resto de tablas intermedias.
