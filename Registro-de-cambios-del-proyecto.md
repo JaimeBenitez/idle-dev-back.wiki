@@ -26,3 +26,15 @@ Aquí detallaremos los cambios y el trabajo realizado en cada día de desarrollo
 * Crud de trabajador completo
 * Dtos de trabajador, crear trabajador y modificar trabajador
 * Error 404 de trabajador
+
+## 19/03
+
+### Base de datos
+
+* Añadidos nuevos datos
+
+### Código
+
+* Crud completo de trabajador_lenguaje
+* Dtos que combinan los datos de trabajador y lenguaje
+* Errores 404 necesarios para el crud de trabajador_lenguaje
