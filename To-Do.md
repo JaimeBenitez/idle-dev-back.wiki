@@ -25,11 +25,11 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 |`/trabajador/{id}/mejoras`                 | Muestra todas las mejoras de un trabajador concreto                     | GET      |
  
 
-- [ ] Crud de Trabajador, estos son los que podrán conseguir las mejoras para los diversos lenguajes
+- [x] Crud de Trabajador, estos son los que podrán conseguir las mejoras para los diversos lenguajes
 
 | Endpoint                                  | Resultado                                                               | Método   |
 |------------------------------------------ |-------------------------------------------------------------------------|:--------:|
-|`/trabajadores`                              | Muestra todos los trabajadores                                          | GET      |
+|`/trabajadores`                            | Muestra todos los trabajadores                                          | GET      |
 |`/trabajador/{id}`                         | Muestra un trabajador concreto                                          | GET      |
 |`/trabajador/{id}`                         | Añade un nuevo trabajador                                               | POST     |
 |`/trabajador/{id}`                         | Actualiza los datos de un usuario(p.e. las mejoras adquiridas)          | PUT      |
@@ -50,8 +50,8 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 
 | Endpoint                                  | Resultado                                                               | Método   |
 |------------------------------------------ |-------------------------------------------------------------------------|:--------:|
-|`/partida/empresa/{id}`                  | Crea un nuevo registro de empresa en una partida                        | POST     |
-|`/partida/empresa/{id}`                  | Actualiza la información de una empresa en una partida (Guardar partida)| PUT      |
+|`/partida/empresa/{id}`                  | Crea un nuevo registro de empresa en una partida                          | POST     |
+|`/partida/empresa/{id}`                  | Actualiza la información de una empresa en una partida (Guardar partida)  | PUT      |
 
 
 - [ ] Crud Trabajador_Lenguaje, aquí se guardan los datos sobre los trabajadores que afectan a cada lenguaje
@@ -68,11 +68,11 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 | Endpoint                                  | Resultado                                                                | Método   |
 |------------------------------------------ |--------------------------------------------------------------------------|:--------:|
 |`/trabajador/mejora/{id}`                  | Crea un nuevo registro de trabajador con una mejora determinada          | POST     |
+|`/trabajador/mejora/{id}`                  | Actualiza la información de un trabajador con una mejora determinada     | PUT      |
 
 
 **Al igual que en los 3 casos anteriores, no son necesarios GETs aquí ya que esta info se recuperará mediante DTO en la tabla de Trabajador**
-**En este caso no hará falta tampoco el PUT ya que no se cambiarán datos ya creados**
-**Un trabajador solo podrá tener 3 mejoras a la vez
+**Un trabajador solo podrá tener 3 mejoras a la vez**
 
 - [ ] Crud Partida, aquí se guardan todos los datos generales de la partida, ademas sirve de punto de unión para toda la base de datos y aquí es donde se
 usaran DTOs para recuperar todos los datos de la partida(Trabajadores obtenidos, lenguajes y empresas)
