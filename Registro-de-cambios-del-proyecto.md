@@ -32,12 +32,15 @@ Aquí detallaremos los cambios y el trabajo realizado en cada día de desarrollo
 ### Base de datos
 
 * Añadidos nuevos datos
+* Modificados los valores de dinero_principal y puntos de aprendizaje de BigInt a Float
 
 ### Código
 
 * Crud completo de trabajador_lenguaje
-* Dtos que combinan los datos de trabajador y lenguaje
-* Errores 404 necesarios para el crud de trabajador_lenguaje
+* Crud completo de trabajador_mejora
+* Crud completo de lenguaje_partida
+* Dtos que afectan a dichas tablas
+* Errores 404 necesarios para dichos cruds
 
 ### Problemas
 * Al intentar sacar los datos del lenguaje asociado a un trabajador desde el crud de trabajadores me encontraba el problema de que todos los valores de la tabla intermedia y de la tabla lenguajes me aparecían como nulos. La manera de solucionarlo ha sido sacar esos datos mediante DTOs pero en el CRUD de la tabla intermedia, que es la que poseía los datos de ambas tablas. Esto se hará de la misma manera en el resto de tablas intermedias.
