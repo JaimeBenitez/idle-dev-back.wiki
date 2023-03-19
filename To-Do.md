@@ -23,12 +23,13 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 
 - [ ] **NOTA: Las propiedades de los trabajadores serán generadas aleatoriamente al comprar uno**
 
-- [ ] Crud Lenguaje_Partida, aquí se guardan los datos sobre los lenguajes que posee el jugador en su partida
+- [x] Crud Lenguaje_Partida, aquí se guardan los datos sobre los lenguajes que posee el jugador en su partida
 
 | Endpoint                                  | Resultado                                                               | Método   |
 |------------------------------------------ |-------------------------------------------------------------------------|:--------:|
-|`/partida/lenguaje/{id}`                 | Crea un nuevo registro de lenguaje en una partida                       | POST     |
-|`/partida/lenguaje/{id}`                 | Actualiza la información de un lenguaje en una partida (Guardar Partida)| PUT      |
+|`/partida/{id}/lenguajes                   | Saca todos los lenguajes de una partida                                 | GET      |
+|`/lenguaje-partida`                        | Crea un nuevo registro de lenguaje en una partida                       | POST     |
+|`/lenguaje-partida/{id}`                   | Actualiza la información de un lenguaje en una partida (Guardar Partida)| PUT      |
 
 **Los gets de las tablas intermedias consistirán en los datos de las 2 tablas que relacionan**
 
@@ -46,28 +47,25 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 | Endpoint                                  | Resultado                                                                | Método   |
 |------------------------------------------ |--------------------------------------------------------------------------|:--------:|
 |`/lenguaje/{id}/trabajadores`              | Muestra todos los trabajadores de un lenguaje concreto                   | GET      |
-|`/trabajador/{id}/mejoras`                 | Muestra todas las mejoras de un trabajador concreto                      | GET      |
-|`/lenguaje/trabajador/{id}`                | Crea un nuevo registro de trabajador en un lenguaje                      | POST     |
-|`/lenguaje/trabajador/{id}`                | Actualiza la información de un trabajador en un lenguaje(Guardar partida)| PUT      |
+|`/trabajador/{id}/lenguajes`               | Muestra todos los lenguajes de un trabajador concreto                    | GET      |
+|`/lenguaje-trabajador`                     | Crea un nuevo registro de trabajador en un lenguaje                      | POST     |
+|`/lenguaje-trabajador/{id}`                | Actualiza la información de un trabajador en un lenguaje(Guardar partida)| PUT      |
 
 **Aqui se recogen los dtos que engloban a las 2 tablas**
 
-- [ ] Crud Trabajador_Mejora, aquí se guardan los datos sobre los trabajadores que tienen cada mejora
+- [x] Crud Trabajador_Mejora, aquí se guardan los datos sobre los trabajadores que tienen cada mejora
 
 | Endpoint                                  | Resultado                                                                | Método   |
 |------------------------------------------ |--------------------------------------------------------------------------|:--------:|
-|`/trabajador/mejora/{id}`                  | Crea un nuevo registro de trabajador con una mejora determinada          | POST     |
-|`/trabajador/mejora/{id}`                  | Actualiza la información de un trabajador con una mejora determinada     | PUT      |
+|`/mejora/{id}/trabajadores`                | Muestra todos los trabajadores con una mejora concreta                   | GET      |
+|`/trabajador/{id}/mejoras`                 | Muestra todas las mejoras de un trabajador concreto                      | GET      |
+|`/trabajador-mejora`                       | Crea un nuevo registro de trabajador con una mejora determinada          | POST     |
+|`/trabajador-mejora/{id}`                  | Actualiza la información de un trabajador con una mejora determinada     | PUT      |
 
-
-**Al igual que en los 3 casos anteriores, no son necesarios GETs aquí ya que esta info se recuperará mediante DTO en la tabla de Trabajador**
 **Un trabajador solo podrá tener 3 mejoras a la vez**
 
 - [ ] Crud Partida, aquí se guardan todos los datos generales de la partida, ademas sirve de punto de unión para toda la base de datos y aquí es donde se
 usaran DTOs para recuperar todos los datos de la partida(Trabajadores obtenidos, lenguajes y empresas)
-
-
-- [ ] Crud Lenguaje_Partida, aquí se guardan los datos sobre los lenguajes que posee el jugador en su partida
 
 | Endpoint                                  | Resultado                                                                             | Método   |
 |------------------------------------------ |---------------------------------------------------------------------------------------|:--------:|
