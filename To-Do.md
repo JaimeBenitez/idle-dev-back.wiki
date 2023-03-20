@@ -27,7 +27,7 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 
 | Endpoint                                  | Resultado                                                               | Método   |
 |------------------------------------------ |-------------------------------------------------------------------------|:--------:|
-|`/partida/{id}/lenguajes                   | Saca todos los lenguajes de una partida                                 | GET      |
+|`/partida/{id}/lenguajes`                   | Saca todos los lenguajes de una partida                                 | GET      |
 |`/lenguaje-partida`                        | Crea un nuevo registro de lenguaje en una partida                       | POST     |
 |`/lenguaje-partida/{id}`                   | Actualiza la información de un lenguaje en una partida (Guardar Partida)| PUT      |
 
