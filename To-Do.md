@@ -34,12 +34,13 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 **Los gets de las tablas intermedias consistirán en los datos de las 2 tablas que relacionan**
 
 
-- [ ] Crud Empresa_Partida, aquí se guardan los datos sobre las empresas que posee el jugador en su partida
+- [x] Crud Empresa_Partida, aquí se guardan los datos sobre las empresas que posee el jugador en su partida
 
 | Endpoint                                  | Resultado                                                               | Método   |
 |------------------------------------------ |-------------------------------------------------------------------------|:--------:|
-|`/partida/empresa/{id}`                  | Crea un nuevo registro de empresa en una partida                          | POST     |
-|`/partida/empresa/{id}`                  | Actualiza la información de una empresa en una partida (Guardar partida)  | PUT      |
+|`/partida/{id}/empresas`                   | Saca todos los lenguajes de una partida                                 | GET      |
+|`/empresa-partida`                         | Crea un nuevo registro de empresa en una partida                        | POST     |
+|`/empresa-partida/{id}`                    | Actualiza la información de una empresa en una partida (Guardar partida)| PUT      |
 
 
 - [x] Crud Trabajador_Lenguaje, aquí se guardan los datos sobre las relaciones entre trabajador y lenguaje
@@ -64,15 +65,14 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 
 **Un trabajador solo podrá tener 3 mejoras a la vez**
 
-- [ ] Crud Partida, aquí se guardan todos los datos generales de la partida, ademas sirve de punto de unión para toda la base de datos y aquí es donde se
-usaran DTOs para recuperar todos los datos de la partida(Trabajadores obtenidos, lenguajes y empresas)
+- [x] Crud Partida, aquí se guardan todos los datos generales de la partida)
 
-| Endpoint                                  | Resultado                                                                             | Método   |
-|------------------------------------------ |---------------------------------------------------------------------------------------|:--------:|
-|`/partida/{id}`                            | Aquí se recuperarán los datos de una partida, es aquí donde se usara el DTO completo  | GET      |
-|`/partida/{id}`                            | Crea  los datos de una partida nueva                                                  | POST     |
-|`/partida/{id}`                            | Actualiza la información de una partida(Guardar partida)                              | PUT      |
+| Endpoint                                  | Resultado                                                                                   | Método   |
+|------------------------------------------ |---------------------------------------------------------------------------------------------|:--------:|
+|`/clasificacion`                           | Aquí se recuperarán los datos de todas las partidas ordenadas por mejor puntuacion(dinero)  | GET      |
+|`/partida/{id}`                            | Aquí se recuperarán los datos de una partida, es aquí donde se usara el DTO completo        | GET      |
+|`/partida`                                 | Crea  los datos de una partida nueva                                                        | POST     |
+|`/partida/{id}`                            | Actualiza la información de una partida(Guardar partida)                                    | PUT      |
 
-**En principio partida no tendrá un get de la lista completa ya que un posible leaderboard se haría desde la tabla usuario, aunque es algo aun a decidir**
 
 - [ ] Resto de DTOs, servicios y recursos necesarios
