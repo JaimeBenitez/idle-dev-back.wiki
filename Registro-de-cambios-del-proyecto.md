@@ -44,3 +44,21 @@ Aquí detallaremos los cambios y el trabajo realizado en cada día de desarrollo
 
 ### Problemas
 * Al intentar sacar los datos del lenguaje asociado a un trabajador desde el crud de trabajadores me encontraba el problema de que todos los valores de la tabla intermedia y de la tabla lenguajes me aparecían como nulos. La manera de solucionarlo ha sido sacar esos datos mediante DTOs pero en el CRUD de la tabla intermedia, que es la que poseía los datos de ambas tablas. Esto se hará de la misma manera en el resto de tablas intermedias.
+
+## 20/03
+
+### Base de datos
+
+* Añadidos nuevos datos
+* modificado nombre de campo dinero_principal -> dinero ya que causaba problemas en las funciones de repositorio
+* Arreglada relación erronea entre trabajador y empresa_partida
+
+### Código
+
+* Añadido Crud completos de Empresa_Partida y Partida
+* Dtos que afectan a dichas tablas
+* Errores 404 de dichas tablas
+
+
+
+
