@@ -5,9 +5,9 @@ Aquí iré poniendo las cosas que tengo por hacer y las iré marcando a medida q
 ## BASE DE DATOS
 
 
-- [ ] Terminar de hacer ajustes en cuanto a los diversos constraints
-- [ ] Insertar todos los datos en las diversas tablas
-- [ ] Hacer comprobaciones de que todos los tipos de cada campo se ajustan a lo necesario
+- [x] Terminar de hacer ajustes en cuanto a los diversos constraints
+- [x] Insertar todos los datos en las diversas tablas
+- [x] Hacer comprobaciones de que todos los tipos de cada campo se ajustan a lo necesario
 - [x] Si el campo JSON da demasiados problemas valorar la posibilidad de convertir dicho campo en una lista de mejoras, lo que crearía otra relación N:M entre trabajador y mejora ( Al final se optó por la M:N)
 
 **CÓDIGO**
