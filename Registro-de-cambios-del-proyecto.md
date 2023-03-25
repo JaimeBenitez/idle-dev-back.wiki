@@ -59,7 +59,7 @@ Aquí detallaremos los cambios y el trabajo realizado en cada día de desarrollo
 * Dtos que afectan a dichas tablas
 * Errores 404 de dichas tablas
 
-##22/03
+## 22/03
 
 ### Base de datos
 
