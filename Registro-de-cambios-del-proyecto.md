@@ -65,4 +65,20 @@ Aquí detallaremos los cambios y el trabajo realizado en cada día de desarrollo
 
 * Añadidos todos los datos base estáticos
 
+##25/03
+
+El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
+
+### Base de datos
+
+* Cambios en la tabla partida, esta ya no tendrá el campo "puntos_aprendizaje"
+* Cambios en la tabla empresa, se añade el campo ranuras_base, que contendrá el numero de ranuras para trabajador que aporta inicialmente
+* Cambios en la tabla mejora, se ha añadido el campo logo
+
+### Código
+
+* Modificados los modelos necesarios para aceptar los cambios en la BD
+* Modificados los DTO necesarios para mostrar la nueva información
+* Modificado el controlador de partida para que ya no contenga el campo de puntos de aprendizaje
+
 
