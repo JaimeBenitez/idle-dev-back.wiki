@@ -65,7 +65,7 @@ Aquí detallaremos los cambios y el trabajo realizado en cada día de desarrollo
 
 * Añadidos todos los datos base estáticos
 
-##25/03
+## 25/03
 
 El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
