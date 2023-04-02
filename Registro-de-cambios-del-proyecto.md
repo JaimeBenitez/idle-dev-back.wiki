@@ -81,4 +81,15 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 * Modificados los DTO necesarios para mostrar la nueva información
 * Modificado el controlador de partida para que ya no contenga el campo de puntos de aprendizaje
 
+## 02/04
+
+### Base de datos
+
+* Añadido campo email en la tabla de usuario
+
+### Código
+
+* Añadidos cambios necesarios para el nuevo campo email de la tabla usuarios
+* Añadido control de CORS ( por ahora totalmente abierto para facilitar el desarrollo )
+
 
