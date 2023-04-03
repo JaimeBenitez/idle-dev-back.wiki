@@ -101,7 +101,7 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 ### Código
 
-* Modificado el endpoint de sacar un usuario de manera que ahora funciona con el nombre en lugar de la id
+* Modificado el endpoint de sacar un usuario de manera que ahora funciona con el nombre en lugar de la id y devuelve el dto en lugar del modelo
 
 
 
