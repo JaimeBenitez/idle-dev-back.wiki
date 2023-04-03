@@ -92,4 +92,16 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 * Añadidos cambios necesarios para el nuevo campo email de la tabla usuarios
 * Añadido control de CORS ( por ahora totalmente abierto para facilitar el desarrollo )
 
+## 03/04
+
+### Base de datos
+
+* Borrados datos de usuario que ya no funcionan por tema de contraseñas
+* Ahora el nombre de usuario es not null
+
+### Código
+
+* Modificado el endpoint de sacar un usuario de manera que ahora funciona con el nombre en lugar de la id
+
+
 
