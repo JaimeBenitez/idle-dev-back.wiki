@@ -103,5 +103,9 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 * Modificado el endpoint de sacar un usuario de manera que ahora funciona con el nombre en lugar de la id y devuelve el dto en lugar del modelo
 
+## 06/04
 
+### Código
+
+* Arreglado CORS para que acepte todos los métodos
 
