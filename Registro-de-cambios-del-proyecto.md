@@ -109,3 +109,13 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 * Arreglado CORS para que acepte todos los métodos
 
+## 14/04
+
+### Base de datos
+
+* Modificada la tabla Empresas para añadir los requerimientos de cada nivel
+
+### Código
+
+* Modificados dto y modelo acorde a los cambios en la BD
+
