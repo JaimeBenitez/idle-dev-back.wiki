@@ -119,3 +119,12 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 * Modificados dto y modelo acorde a los cambios en la BD
 
+## 18/04
+
+### Base de datos
+
+* Añadidos nuevos datos de prueba
+
+### Código
+
+* Añadido nuevo endpoint para sacar los trabajadores de una partida 
