@@ -135,6 +135,6 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 * El campo experiencia_lenguaje de la tabla trabajador_lenguaje pasa de int a float
 
-### 
+### Código
 
 * Corregido el error de las funciones invertidas en el controlador de trabajador_lenguaje. (getWorkersByLanguage y getLanguagesByWorker)
