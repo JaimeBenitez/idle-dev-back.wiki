@@ -128,3 +128,13 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 ### Código
 
 * Añadido nuevo endpoint para sacar los trabajadores de una partida 
+
+## 19/04
+
+### Base de datos
+
+* El campo experiencia_lenguaje de la tabla trabajador_lenguaje pasa de int a float
+
+### 
+
+* Corregido el error de las funciones invertidas en el controlador de trabajador_lenguaje. (getWorkersByLanguage y getLanguagesByWorker)
