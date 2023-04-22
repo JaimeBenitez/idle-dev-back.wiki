@@ -138,3 +138,13 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 ### Código
 
 * Corregido el error de las funciones invertidas en el controlador de trabajador_lenguaje. (getWorkersByLanguage y getLanguagesByWorker)
+
+## 22/04
+
+### Base de datos
+
+* Añadido campo sexo a la tabla trabajador
+
+### Código
+
+* Añadidos todos los campos necesarios para aceptar el nuevo campo sexo de la tabla trabajador
