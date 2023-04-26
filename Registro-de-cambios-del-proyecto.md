@@ -148,3 +148,13 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 ### Código
 
 * Añadidos todos los campos necesarios para aceptar el nuevo campo sexo de la tabla trabajador
+
+## 26/04
+
+### Base de datos
+
+* Añadido campo imagen a trabajadores
+
+### Código
+
+* Añadido sistema de subida de ficheros e implementado en el POST de trabajador
