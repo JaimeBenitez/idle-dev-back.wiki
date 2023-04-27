@@ -43,7 +43,7 @@ Aquí detallaremos los cambios y el trabajo realizado en cada día de desarrollo
 * Errores 404 necesarios para dichos cruds
 
 ### Problemas
-* Al intentar sacar los datos del lenguaje asociado a un trabajador desde el crud de trabajadores me encontraba el problema de que todos los valores de la tabla intermedia y de la tabla lenguajes me aparecían como nulos. La manera de solucionarlo ha sido sacar esos datos mediante DTOs pero en el CRUD de la tabla intermedia, que es la que poseía los datos de ambas tablas. Esto se hará de la misma manera en el resto de tablas intermedias.
+* 01: Al intentar sacar los datos del lenguaje asociado a un trabajador desde el crud de trabajadores me encontraba el problema de que todos los valores de la tabla intermedia y de la tabla lenguajes me aparecían como nulos. La manera de solucionarlo ha sido sacar esos datos mediante DTOs pero en el CRUD de la tabla intermedia, que es la que poseía los datos de ambas tablas. Esto se hará de la misma manera en el resto de tablas intermedias.
 
 ## 20/03
 
@@ -158,3 +158,10 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 ### Código
 
 * Añadido sistema de subida de ficheros e implementado en el POST de trabajador
+
+## 27/04
+
+### Problemas
+
+* 02: Me encuentro con el problema de que no me pilla el post desde el cliente, da problemas con el multipart pero funciona desde insomnia. Se procede a
+cambiar el directorio de imagenes y su elección del front al back, mas el problema persiste
