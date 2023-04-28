@@ -163,5 +163,10 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 ### Problemas
 
-* 02: Me encuentro con el problema de que no me pilla el post desde el cliente, da problemas con el multipart pero funciona desde insomnia. Se procede a
-cambiar el directorio de imagenes y su elección del front al back, mas el problema persiste
+* 02: Me encuentro con el problema de que no me pilla el post desde el cliente, da problemas con el multipart pero funciona desde insomnia. 
+
+## 28/04
+
+### Soluciones
+
+*02: Se cambio la logica de seleccion de logo al back, usando la carpeta static en resources, de manera que ya no es necesario el multipart
