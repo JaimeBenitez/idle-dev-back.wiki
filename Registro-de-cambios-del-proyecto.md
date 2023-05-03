@@ -169,14 +169,24 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 ### Soluciones
 
-*02: Se cambio la logica de seleccion de logo al back, usando la carpeta static en resources, de manera que ya no es necesario el multipart
+* 02: Se cambio la logica de seleccion de logo al back, usando la carpeta static en resources, de manera que ya no es necesario el multipart
 
 ## 02/05
 
 ### Base de datos
 
-Cambiado el campo de logo en la tabla lenguajes de varchar 45 a varchar 255
+* Cambiado el campo de logo en la tabla lenguajes de varchar 45 a varchar 255
 
 ### Código
 
-Añadido PUT con el endpoint lenguaje/{id} unicamente para uso interno, para poder introducir los logos
+* Añadido PUT con el endpoint lenguaje/{id} unicamente para uso interno, para poder introducir los logos
+
+## 03/05
+
+### Base de datos
+
+* Añadidos los logos de todas las tecnologias
+
+### Código
+
+* Modificado el dto de trabajador_lenguaje para que ahora devuelva también el logo del lenguaje
