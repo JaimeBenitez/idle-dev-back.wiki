@@ -190,3 +190,13 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 ### Código
 
 * Modificado el dto de trabajador_lenguaje para que ahora devuelva también el logo del lenguaje
+
+## 05/05
+
+### Base de datos
+
+* Añadidas imagenes a la tabla de mejoras y modificados los campos de id_trabajador e id_mejora de la tabla trabajador_mejora para que no sean unicos
+
+### Código
+
+* Añadido PUT al controlador de trabajador_mejora para poder meter los logos
