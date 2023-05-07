@@ -195,8 +195,19 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 ### Base de datos
 
-* Añadidas imagenes a la tabla de mejoras y modificados los campos de id_trabajador e id_mejora de la tabla trabajador_mejora para que no sean unicos
+* Añadidas imágenes a la tabla de mejoras y modificados los campos de id_trabajador e id_mejora de la tabla trabajador_mejora para que no sean únicos
 
 ### Código
 
 * Añadido PUT al controlador de trabajador_mejora para poder meter los logos
+
+## 07/05
+
+### Base de datos
+
+* Modificados los campos de requerimiento en empresas por solo dos campos, uno con los valores del requerimiento y otro con las tecnologías a las que afecta, todo en string.
+* Añadidas a la base de datos el resto de tecnologías del juego, faltan los logos
+
+### Código
+
+* Modificados modelo, dtos y controlador para que acepten los nuevos campos. Ahora el dto de empresa_partida devuelve también la id
