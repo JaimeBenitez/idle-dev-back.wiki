@@ -211,3 +211,10 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 ### Código
 
 * Modificados modelo, dtos y controlador para que acepten los nuevos campos. Ahora el dto de empresa_partida devuelve también la id
+
+## 08/05
+
+### Base de datos
+
+* Añadidos logos de las tecnologías restantes
+* Añadidas resto de mejoras, faltan los logos
