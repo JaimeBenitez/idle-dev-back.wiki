@@ -218,3 +218,14 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 * Añadidos logos de las tecnologías restantes
 * Añadidas resto de mejoras, faltan los logos
+
+## 09/05
+
+### Base de datos 
+
+* Añadidos logos de mejoras restantes
+* Cambiado tipo del dinero_principal de Float a Double
+
+### Código
+
+* Cambiado el tipo del dinero principal en los dtos correspondientes y en el modelo de partida
