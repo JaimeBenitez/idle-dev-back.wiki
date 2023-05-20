@@ -229,3 +229,7 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 ### Código
 
 * Cambiado el tipo del dinero principal en los dtos correspondientes y en el modelo de partida
+
+## 20/05
+
+* Añadida id de relación en el dto de trabajador_lenguaje
