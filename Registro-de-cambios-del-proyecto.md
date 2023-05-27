@@ -232,4 +232,18 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 ## 20/05
 
+### Código
+
 * Añadida id de relación en el dto de trabajador_lenguaje
+
+## 27/05
+
+### Base de datos
+
+* Cambiados los multiplicadores de la tabla mejoras de float a tinyint
+
+### Código
+
+* Modificados modelos y dtos para que acepten el cambio de la BD
+* Modificada la función GET de mejoras por trabajador para que devuelva un array vacío
+
