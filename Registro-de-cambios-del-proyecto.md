@@ -247,3 +247,10 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 * Modificados modelos y dtos para que acepten el cambio de la BD
 * Modificada la función GET de mejoras por trabajador para que devuelva un array vacío
 
+## 29/05
+
+### Código
+
+* Creado el dto de edición de usuario
+
+
