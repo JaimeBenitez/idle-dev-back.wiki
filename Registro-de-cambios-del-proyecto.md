@@ -253,4 +253,7 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 * Creado el dto de edición de usuario
 
+## 31/05
+
+* Añadida función de subida de avatar al controlador de usuario
 
