@@ -255,5 +255,13 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 ## 31/05
 
+### Código
+
 * Añadida función de subida de avatar al controlador de usuario
+
+## 03/06
+
+### Código
+
+* Modificada la función de subida de avatar para que este sea opcional
 
