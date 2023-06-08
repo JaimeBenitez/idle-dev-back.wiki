@@ -265,3 +265,11 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 * Modificada la función de subida de avatar para que este sea opcional
 
+## 06/06
+
+* Backend y BD desplegados
+
+## 08/06
+
+* Añadida autenticación con JWT
+
