@@ -271,5 +271,16 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 
 ## 08/06
 
-* Añadida autenticación con JWT
+* Añadida autenticación con JWT y encriptación de contraseñas con Bcrypt
+
+## 09/06
+
+### Base de datos
+
+* Modificados los valores de los campos de contraseña de los usuarios existentes para que coincidan con la nueva encriptación
+
+### Código
+
+* Modificado el endpoint de edición de usuario para que use ahora la encriptación de contraseñas
+* Arreglado el problema que hacía que no se vieran las imágenes por falta de permisos
 
