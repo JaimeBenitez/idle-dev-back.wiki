@@ -284,3 +284,14 @@ El game design ha cambiado con lo que la base de datos ha tenido que adaptarse
 * Modificado el endpoint de edición de usuario para que use ahora la encriptación de contraseñas
 * Arreglado el problema que hacía que no se vieran las imágenes por falta de permisos
 
+## 11/09
+
+### Base de datos
+
+* Realizados cambios en los enlaces de las imagenes para que ahora sean aceptadas en PROD
+
+### Código
+
+* Realizados cambios al CORS, función de subida de imagenes de trabajadores, put de usuario y a los datos de aplication.properties para poder trabajar en PROD 
+
+# MVC TERMINADO
